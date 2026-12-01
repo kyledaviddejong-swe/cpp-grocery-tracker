@@ -1,5 +1,7 @@
 # Grocery Frequency Tracker · C++
 
+[![Tests](https://github.com/kyledaviddejong-swe/cpp-grocery-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/kyledaviddejong-swe/cpp-grocery-tracker/actions/workflows/tests.yml)
+
 A small console program that reads a grocery purchase list, counts how often each item appears, and offers a lookup, a complete frequency list and a text histogram. It also writes the counts to `frequency.dat` when it starts.
 
 **Available here** — complete C++ source, an original sample input and focused regression checks. No external libraries are required.
